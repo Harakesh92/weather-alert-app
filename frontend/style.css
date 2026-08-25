@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 700px;
+    text-align: center;
+}
+
+h1 {
+    color: #ffffff;
+    font-size: 38px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #f1f1f1;
+    margin-bottom: 25px;
+    font-size: 16px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-box button {
+    padding: 14px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #2563eb;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background: #1d4ed8;
+}
+
+.weather-card {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.weather-card h2 {
+    font-size: 28px;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.temperature {
+    font-size: 60px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+.weather-card > p {
+    color: #555;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.details {
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+}
+
+.details div {
+    flex: 1;
+    background: #f1f5f9;
+    padding: 18px 10px;
+    border-radius: 12px;
+}
+
+.details span {
+    font-size: 25px;
+}
+
+.details p {
+    color: #666;
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+.details strong {
+    color: #222;
+    font-size: 18px;
+}
+
+.alert-box {
+    margin-top: 20px;
+    padding: 16px;
+    background: #fff3cd;
+    color: #856404;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 30px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .details {
+        flex-direction: column;
+    }
+}

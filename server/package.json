@@ -1,0 +1,15 @@
+{
+  "name": "weather-dashboard-server",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "web-push": "^3.6.7"
+  }
+}
